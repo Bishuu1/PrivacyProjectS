@@ -1,0 +1,7 @@
+Resumen de procesamiento para listaipsa.txt
+Timestamp: 20250215_165643
+Total URLs procesadas: 28
+Políticas encontradas: 9
+Errores: 7
+No encontradas: 12
+Tasa de éxito: 32.14%

@@ -1,0 +1,7 @@
+Resumen de procesamiento para lista.txt
+Timestamp: 20250215_163457
+Total URLs procesadas: 100
+Políticas encontradas: 41
+Errores: 13
+No encontradas: 46
+Tasa de éxito: 41.00%
