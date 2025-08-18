@@ -1,0 +1,101 @@
+Website,Privacy Policy,Method
+https://google.com,https://google.com/privacy,common_path
+https://google.cl,https://google.cl/privacy.html,common_path
+https://youtube.com,https://youtube.com/privacy,common_path
+https://facebook.com,Error: Cannot access site,error
+https://instagram.com,No encontrado,not_found
+https://bancoestado.cl,Error: Cannot access site,error
+https://wikipedia.org,https://wikipedia.org/es/privacidad,common_path
+https://whatsapp.com,No encontrado,not_found
+https://x.com,https://x.com/privacy,common_path
+https://biobiochile.cl,https://www.biobiochile.cl/privacidad.pdf,link_search
+https://mercadolibre.cl,Error: Cannot access site,error
+https://emol.com,https://emol.com/movil/terminos/privacidad.aspx,link_search
+https://tiktok.com,No encontrado,not_found
+https://twitter.com,https://twitter.com/privacy,common_path
+https://netflix.com,https://netflix.com/privacy,common_path
+https://falabella.com,No encontrado,not_found
+https://microsoftonline.com,Error: Cannot access site,error
+https://pornhub.com,No encontrado,not_found
+https://bing.com,https://bing.com/privacy,common_path
+https://xvideos.com,https://info.xvideos.net/legal/privacy,link_search
+https://claveunica.gob.cl,No encontrado,not_found
+https://chatgpt.com,No encontrado,not_found
+https://aliexpress.com,No encontrado,not_found
+https://office.com,https://privacy.microsoft.com/es-es,link_search
+https://live.com,https://privacy.microsoft.com/es-es,link_search
+https://latercera.com,https://latercera.com/politicas-de-privacidad,common_path
+https://lacuarta.com,https://lacuarta.com/politica-de-privacidad,common_path
+https://twitch.tv,No encontrado,not_found
+https://reddit.com,No encontrado,not_found
+https://entel.cl,https://entel.cl/politicas-de-privacidad,common_path
+https://microsoft.com,https://microsoft.com/privacy,common_path
+https://lider.cl,No encontrado,not_found
+https://marca.com,https://www.marca.com/corporativo/politica-privacidad.html,link_search
+https://canva.com,No encontrado,not_found
+https://leerolymp.com,Error: Cannot access site,error
+https://sii.cl,Error: Cannot access site,error
+https://transbank.cl,https://publico.transbank.cl/pol%C3%ADtica-de-privacidad,link_search
+https://paris.cl,https://paris.cl/privacy-policy.html,common_path
+https://msn.com,No encontrado,not_found
+https://pinterest.com,Error: Cannot access site,error
+https://linkedin.com,https://linkedin.com/legal/privacy-policy,common_path
+https://cooperativa.cl,No encontrado,not_found
+https://spotify.com,Error: Cannot access site,error
+https://disneyplus.com,https://disneyplus.com/privacy,common_path
+https://amazon.com,Error: Cannot access site,error
+https://openai.com,No encontrado,not_found
+https://as.com,https://as.com/privacidad,common_path
+https://santander.cl,Error: Cannot access site,error
+https://movistar.cl,No encontrado,not_found
+https://xnxx.com,https://xnxx.com/privacy_policy,common_path
+https://chilevision.cl,https://privacy.paramount.com/policy,link_search
+https://bancofalabella.cl,No encontrado,not_found
+https://ripley.cl,No encontrado,not_found
+https://elmostrador.cl,https://elmostrador.cl/page/politica-de-privacidad-y-condiciones-de-uso.html,link_search
+https://max.com,https://max.com/privacy,common_path
+https://chileatiende.gob.cl,https://chileatiende.gob.cl/politica-de-privacidad,common_path
+https://yahoo.com,Error: Cannot access site,error
+https://infobae.com,https://infobae.com/politicas-de-privacidad,common_path
+https://wom.cl,No encontrado,not_found
+https://primevideo.com,https://primevideo.com/privacy,common_path
+https://kick.com,Error: Cannot access site,error
+https://jugabet.cl,No encontrado,not_found
+https://bancochile.cl,No encontrado,not_found
+https://weather.com,No encontrado,not_found
+https://latamairlines.com,No encontrado,not_found
+https://sodimac.cl,No encontrado,not_found
+https://duckduckgo.com,No encontrado,not_found
+https://meteored.cl,No encontrado,not_found
+https://betano.com,No encontrado,not_found
+https://cuevana.biz,No encontrado,not_found
+https://bci.cl,No encontrado,not_found
+https://puntoticket.com,No encontrado,not_found
+https://uc.cl,https://uc.cl/politica-de-privacidad,common_path
+https://vk.com,https://vk.com/legal,common_path
+https://roblox.com,No encontrado,not_found
+https://librefutbol.su,No encontrado,not_found
+https://uchile.cl,https://uchile.cl/informacion-general/politica-de-privacidad-de-la-informacion-y-datos-personales,link_search
+https://solotodo.cl,No encontrado,not_found
+https://discord.com,No encontrado,not_found
+https://samsung.com,No encontrado,not_found
+https://computrabajo.com,No encontrado,not_found
+https://crunchyroll.com,https://crunchyroll.com/privacy,common_path
+https://redgol.cl,https://redgol.cl/info/terminos-y-condiciones,link_search
+https://lun.com,No encontrado,not_found
+https://yapo.cl,No encontrado,not_found
+https://animeonline.ninja,Error: Cannot access site,error
+https://cnnchile.com,https://cnnchile.com/page/politica-de-privacidad/,link_search
+https://servipag.com,No encontrado,not_found
+https://adnradio.cl,https://adnradio.cl/page/aviso-legal.html/,link_search
+https://clarin.com,https://clarin.com/ayuda/terminos-condiciones.html,link_search
+https://inacap.cl,No encontrado,not_found
+https://coolbetchile.com,No encontrado,not_found
+https://cruzverde.cl,No encontrado,not_found
+https://chileautos.cl,No encontrado,not_found
+https://letras.com,https://letras.com/privacy,common_path
+https://pjud.cl,No encontrado,not_found
+https://elespanol.com,https://www.elespanol.com/aviso_legal/,link_search
+https://clarochile.cl,https://www.clarochile.cl/personas/proteccion-de-datos/,link_search
+https://booking.com,No encontrado,not_found
+https://13.cl,No encontrado,not_found

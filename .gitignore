@@ -169,6 +169,5 @@ pdfs1/
 **/summaries2/**
 **/faiss_db/
 **/token_report_20250409_054902.json
-**.csv
 credenciales.json
 resultados_evaluacion_rag/**
